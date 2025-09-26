@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jorge Vasquez | Desarrollo Web & Soluciones</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <style>
+    /* separa el botón del texto */
+    .hero-text .btn-primary {
+      display: inline-block;
+      margin-top: 30px; /* agrega espacio arriba del botón */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <h1 class="logo">Dev<span>Solutions</span></h1>
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#estadisticas">Estadísticas</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto" class="btn-primary small">Contrátame</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h2>Desarrollo Web & Soluciones Digitales</h2>
+        <p>Transformo tus ideas en aplicaciones y sitios web profesionales, optimizados y listos para generar resultados.</p>
+        <a href="#contacto" class="btn-primary">Solicitar presupuesto</a>
+      </div>
+      <div class="hero-image">
+        <img src="mi-foto.jpg" alt="Jorge Vasquez" class="hero-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MI -->
+<section class="about container" id="sobre-mi">
+  <h2>Sobre mí</h2>
+  <div class="split">
+    <div class="split-image">
+      <img src="images/mi-nueva-foto.jpg" alt="Jorge Vasquez">
+    </div>
+    <div class="split-text">
+      <p>Soy un programador de 19 años especializado en desarrollo web y soluciones a medida para emprendedores y empresas. Mi enfoque es crear productos limpios, rápidos y con buena experiencia de usuario.</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- SERVICIOS -->
+  <section class="services container" id="servicios">
+    <h2>Servicios</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Desarrollo Web</h3>
+        <p>Sitios web modernos, responsivos y optimizados para SEO.</p>
+        <span class="price">Desde $150 USD</span>
+      </div>
+      <div class="service-card">
+        <h3>Aplicaciones Personalizadas</h3>
+        <p>Soluciones a medida en Python/JavaScript para tu negocio.</p>
+        <span class="price">Desde $300 USD</span>
+      </div>
+      <div class="service-card">
+        <h3>Mantenimiento y Soporte</h3>
+        <p>Actualización y optimización continua de tu web o app.</p>
+        <span class="price">Planes mensuales</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="process container">
+    <h2>Mi Proceso de Trabajo</h2>
+    <div class="process-steps">
+      <div class="step">
+        <h3>Consulta inicial</h3>
+        <p>Escuchamos tus necesidades y definimos objetivos.</p>
+      </div>
+      <div class="step">
+        <h3>Propuesta y presupuesto</h3>
+        <p>Te presento una propuesta adaptada a tu proyecto.</p>
+      </div>
+      <div class="step">
+        <h3>Desarrollo y entrega</h3>
+        <p>Diseño, desarrollo y entrega del producto final.</p>
+      </div>
+      <div class="step">
+        <h3>Soporte post-lanzamiento</h3>
+        <p>Asistencia y mantenimiento después de la entrega.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="projects container" id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://images.pexels.com/photos/3184308/pexels-photo-3184308.jpeg" alt="Sitio web corporativo">
+        <h3>Sitio web corporativo</h3>
+        <p>Desarrollo web para empresa local con panel administrativo.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg" alt="Aplicación Python">
+        <h3>Aplicación Python</h3>
+        <p>Automatización de procesos internos de una startup.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://images.pexels.com/photos/6078127/pexels-photo-6078127.jpeg" alt="Tienda Online">
+        <h3>Tienda Online</h3>
+        <p>E-commerce completo con pasarela de pagos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTADÍSTICAS -->
+  <section class="stats container" id="estadisticas">
+    <h2>Mis Resultados</h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>+50</h3>
+        <p>Proyectos completados</p>
+      </div>
+      <div class="stat-card">
+        <h3>+30</h3>
+        <p>Clientes satisfechos</p>
+      </div>
+      <div class="stat-card">
+        <h3>4.9/5</h3>
+        <p>Calificación promedio</p>
+      </div>
+      <div class="stat-card">
+        <h3>+2000</h3>
+        <p>Visitas a mi web</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog container" id="blog">
+    <h2>Artículos y Tips</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg" alt="Cómo mejorar el SEO de tu web">
+        <h3>Cómo mejorar el SEO de tu web</h3>
+        <p>Consejos para posicionar tu página en Google.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://images.pexels.com/photos/3184632/pexels-photo-3184632.jpeg" alt="Automatiza procesos de tu negocio">
+        <h3>Automatiza procesos de tu negocio</h3>
+        <p>Scripts y apps para ahorrar tiempo y dinero.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg" alt="Diseño UX básico">
+        <h3>Diseño UX básico</h3>
+        <p>Buenas prácticas para la experiencia del usuario.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="testimonials container" id="testimonios">
+    <h2>Lo que dicen de mí</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <p>“Excelente profesional, entendió rápido mi necesidad y la convirtió en un sitio hermoso.”</p>
+        <h4>- Cliente A ⭐⭐⭐⭐⭐</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>“Mi web carga mucho más rápido ahora y recibo más contactos, ¡gracias!”</p>
+        <h4>- Cliente B ⭐⭐⭐⭐⭐</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta">
+    <div class="container">
+      <h2>¿Listo para tu próximo proyecto?</h2>
+      <a href="#contacto" class="btn-primary">Contrátame ahora</a>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact container" id="contacto">
+    <h2>Contacto</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Describe tu proyecto"></textarea>
+      <button type="submit" class="btn-primary">Enviar</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Jorge Vasquez · Ilnenefloy69@gmail.com</p>
+  </footer>
+
+  <script>
+    ScrollReveal().reveal('.container h2', {delay: 100, distance: '30px', origin: 'bottom'});
+    ScrollReveal().reveal('.service-card, .project-card, .testimonial-card, .stat-card', {interval: 150});
+  </script>
+
+</body>
+</html>
